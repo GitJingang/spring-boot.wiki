@@ -8,7 +8,7 @@ spring cloud的源码解析（Eureka）：http://www.spring4all.com/article/317
 ## 二.插件的介绍
 * 1.maven的介绍 略
 * 2.Spring Tool suite的介绍。
-  a.作用：利用它快速的实现Spring Boot的项目的搭建
+  1. a.作用：利用它快速的实现Spring Boot的项目的搭建
 * 3.eclipse如何安装 suite插件步骤：
   解压Eclipse，打开Help --->Install New Software
 
