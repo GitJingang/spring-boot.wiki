@@ -1,6 +1,6 @@
 一.课程的使用工具
-Spring Tool Suite: https://spring.io/tools/sts/all;
-Eclipse: http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/photon/M4/eclipse-java-photon-M4-win32-x86_64.zip&mirror_id=1142
+**(1)**.Spring Tool Suite: https://spring.io/tools/sts/all
+**(2)**.Eclipse: http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/photon/M4/eclipse-java-photon-M4-win32-x86_64.zip&mirror_id=1142
 
 安装教程：http://www.roncoo.com/article/detail/124661
 spring cloud的源码解析（Eureka）：http://www.spring4all.com/article/317
