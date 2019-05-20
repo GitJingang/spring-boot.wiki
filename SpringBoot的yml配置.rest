@@ -1,4 +1,4 @@
-#开发配置
+1. #开发配置
 spring:
   data:
    solr:
